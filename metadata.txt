@@ -1,0 +1,20 @@
+[general]
+name=Fiscalização Fotos SEI Teste Plugin
+qgisMinimumVersion=3.4
+qgisMaximumVersion=3.99
+description=Ferramentas de Controle de Qualidade Integrado (CQI) para produtos aerofotogramétricos com saída em HTML (Versão de Teste).
+version=1.0.0
+author=Eliza Silva Maia
+email=contato@example.com
+
+about=Plugin de teste desenvolvido para automatizar a fiscalização e o controle de qualidade de mapeamentos aerofotogramétricos (conformidade EPSG de imagens brutas e verificação de ângulos de atitude omega/phi/kappa), gerando relatórios técnicos em HTML.
+
+tracker=https://github.com/eliza/fiscalizacao_fotos_sei_teste_plugin/issues
+repository=https://github.com/eliza/fiscalizacao_fotos_sei_teste_plugin
+hasProcessingProvider=yes
+tags=photogrammetry,quality control,cqi,et-edgv,epsg,attitude,sei
+homepage=https://github.com/eliza/fiscalizacao_fotos_sei_teste_plugin
+category=Analysis
+icon=icon.png
+experimental=True
+deprecated=False

@@ -1,0 +1,1 @@
+# fiscalizacao_fotos_sei_teste_plugin
